@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow">
+
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#93d7d6" />
+    <title>Glass study — Victor Recabarren</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        color: #173e40;
+        background: #93d7d6;
+      }
+      #root {
+        position: fixed;
+        inset: 0;
+        visibility: hidden;
+      }
+      .glass-ready #root {
+        visibility: visible;
+      }
+      .glass-ready #glass-native,
+      #mix,
+      #mix:target ~ #portal {
+        display: none;
+      }
+      #mix:target {
+        display: grid;
+      }
+      #glass-native img,
+      #glass-native video {
+        max-width: 100%;
+        height: auto;
+      }
+    </style>
+    <script type="module" crossorigin src="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/glass-DLon1Lrz.js"></script>
+    <link rel="modulepreload" crossorigin href="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/client-BBu4Pnr6.js">
+    <link rel="stylesheet" crossorigin href="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/glass-BWtaZ5cs.css">
+  </head>
+  <body>
+    <main id="glass-native">
+      <a class="native-back" href="./">↶ Portfolio</a>
+      <section class="native-case" id="mix" aria-labelledby="mix-title">
+        <header>
+          <p>A voting round · iPhone</p>
+          <h1 id="mix-title">Mix</h1>
+        </header>
+        <div class="native-media">
+          <img
+            src="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/mix-voting-xCHmB6ky.png"
+            alt="The pink Mix voting screen shows a disco ball and a song ballot for Songs for a slow Saturday morning."
+            width="313"
+            height="680"
+            loading="lazy"
+          />
+        </div>
+        <nav aria-label="Study navigation">
+          <a href="#portal">Customer portal →</a>
+        </nav>
+      </section>
+      <section class="native-case" id="portal" aria-labelledby="portal-title">
+        <header>
+          <p>Moss &amp; Clay · CMS theme study</p>
+          <h1 id="portal-title">Customer portal</h1>
+        </header>
+        <div class="native-media">
+          <video
+            id="glass-native-film"
+            src="./media/portal-demo.mp4"
+            poster="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/portal-poster-CHu60Ksj.webp"
+            controls
+            playsinline
+            muted
+            loop
+            preload="none"
+            width="1280"
+            height="720"
+            aria-label="Customer portal theme demo"
+          ></video>
+        </div>
+        <nav aria-label="Study navigation">
+          <a id="glass-native-demo" href="./media/portal-demo.mp4"
+            >Open demo film</a
+          >
+          <a href="#mix">Mix →</a>
+        </nav>
+      </section>
+    </main>
+    <div id="root"></div>
+  </body>
+</html>

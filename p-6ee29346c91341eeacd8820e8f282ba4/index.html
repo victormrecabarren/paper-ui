@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex, nofollow">
+
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <script>
+      // Older shared study links open the standalone, immediately readable page.
+      const params = new URLSearchParams(location.search)
+      if (params.get('study') === 'glass') {
+        const study = new URL('glass.html', location.href)
+        if (params.get('project') === 'mix' || location.hash === '#mix') study.hash = 'mix'
+        location.replace(study.href)
+      }
+      // Safari can deliver native pinch gestures before the paper scene mounts.
+      for (const type of ['gesturestart', 'gesturechange']) {
+        document.addEventListener(type, (event) => event.preventDefault(), { passive: false })
+      }
+    </script>
+    <meta name="theme-color" content="#93d7d6" />
+    <title>Victor Recabarren — Selected work</title>
+    <script type="module" crossorigin src="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/portfolio-C1Qk5yiz.js"></script>
+    <link rel="modulepreload" crossorigin href="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/client-BBu4Pnr6.js">
+    <link rel="modulepreload" crossorigin href="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/paperGeometries-pntbexdf.js">
+    <link rel="stylesheet" crossorigin href="/paper-ui/p-6ee29346c91341eeacd8820e8f282ba4/assets/portfolio-DkRA5S5N.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><a href="./glass.html">Open the glass study</a></noscript>
+  </body>
+</html>
